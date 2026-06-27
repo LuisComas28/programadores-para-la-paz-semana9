@@ -1,0 +1,24 @@
+Sistema operativo
+Es el software base que gestiona todo el hardware de la máquina (procesador, memoria, almacenamiento).
+ Actúa como intermediario, permitiendo que otros programas como Node.js se ejecuten y accedan a los 
+ recursos del sistema de forma segura.
+
+Node.js
+Es un entorno de ejecución que permite correr código JavaScript directamente en el servidor, 
+fuera del navegador web. Su función es interpretar y ejecutar la lógica de la aplicación de 
+manera rápida, eficiente y orientada a eventos.
+
+Aplicación server.js
+Es el archivo principal de código (escrito en JavaScript) que contiene las reglas de negocio 
+de tu servidor. Su función es arrancar el backend, configurar las rutas, procesar las solicitudes
+ de los usuarios y decidir qué respuestas enviar.
+
+Puerto
+Es un punto final de comunicación virtual o "puerta digital" en una dirección IP. Su función es 
+canalizar el tráfico de red para que el sistema operativo sepa exactamente a qué aplicación 
+específica debe entregarle los datos que van llegando.
+
+Logs
+Son los registros o historiales de eventos generados por la aplicación y el servidor durante su 
+funcionamiento. Su función es documentar errores, accesos y actividades para que los desarrolladores
+ puedan monitorear la salud del sistema y solucionar problemas.
